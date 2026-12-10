@@ -38,7 +38,7 @@ The project consists of five main tasks:
 
 ## Task 1: Introduction to SeaBee and Sigma2
 
-Following selection of the Lund AI team, SeaBee researchers will organise an introductory workshop covering:
+Following selection of the Lund AI team, SeaBee researchers will organise an introductory online workshop covering:
 
 - Overview of SeaBee and relevant datasets
 - Existing habitat-classification products
